@@ -1,0 +1,136 @@
+@import "tailwindcss";
+@import "tailwindcss/theme";
+@import "tailwindcss/utilities";
+
+@theme {
+  --color-primary-50: #f8fafc;
+  --color-primary-100: #f1f5f9;
+  --color-primary-200: #e2e8f0;
+  --color-primary-300: #cbd5e1;
+  --color-primary-400: #94a3b8;
+  --color-primary-500: #64748b;
+  --color-primary-600: #475569;
+  --color-primary-700: #334155;
+  --color-primary-800: #1e293b;
+  --color-primary-900: #0f172a;
+  --color-primary-950: #020617;
+
+  --color-secondary-50: #fafafa;
+  --color-secondary-100: #f5f5f5;
+  --color-secondary-200: #e5e5e5;
+  --color-secondary-300: #d4d4d4;
+  --color-secondary-400: #a3a3a3;
+  --color-secondary-500: #737373;
+  --color-secondary-600: #525252;
+  --color-secondary-700: #404040;
+  --color-secondary-800: #262626;
+  --color-secondary-900: #171717;
+  --color-secondary-950: #0a0a0a;
+
+  --color-tertiary-50: #f0f9ff;
+  --color-tertiary-100: #e0f2fe;
+  --color-tertiary-200: #bae6fd;
+  --color-tertiary-300: #7dd3fc;
+  --color-tertiary-400: #38bdf8;
+  --color-tertiary-500: #0ea5e9;
+  --color-tertiary-600: #0284c7;
+  --color-tertiary-700: #0369a1;
+  --color-tertiary-800: #075985;
+  --color-tertiary-900: #0c4a6e;
+  --color-tertiary-950: #082f49;
+}
+
+html,
+body {
+  @apply bg-secondary-950 text-primary-200 m-0 p-0 font-sans;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.panel {
+  @apply bg-secondary-800/75 border-secondary-700 backdrop-blur;
+}
+
+.v-separator {
+  @apply bg-secondary-700 w-px h-full;
+}
+
+.h-separator {
+  @apply bg-secondary-700 w-full h-px;
+}
+
+.tab {
+  @apply cursor-pointer transition-all;
+  @apply text-primary-500 border-secondary-700 border-b-2 px-4;
+  @apply hover:bg-secondary-800 hover:border-secondary-600 hover:text-primary-100;
+}
+
+.tab.active {
+  @apply bg-secondary-800 border-tertiary-500 text-primary-100 font-bold;
+}
+
+button {
+  @apply cursor-pointer outline-none border-none transition-all;
+  @apply disabled:cursor-not-allowed;
+}
+
+.button-primary {
+  @apply px-2 py-2 bg-tertiary-500 ring-tertiary-700 text-primary-100 font-bold text-xs ring;
+  @apply hover:bg-tertiary-400;
+  @apply active:bg-tertiary-600;
+  @apply disabled:bg-tertiary-700;
+}
+
+input {
+  @apply cursor-text outline-none transition-all;
+  @apply disabled:cursor-not-allowed;
+}
+
+.input-primary {
+  @apply px-4 py-2 bg-secondary-800/75 border-secondary-700 text-primary-100 rounded border font-normal;
+  @apply focus:ring-2 focus:ring-tertiary-500;
+  @apply placeholder:font-medium;
+  @apply disabled:cursor-not-allowed;
+}
+
+.input-field-primary {
+  @apply px-4 py-2 bg-secondary-800/75 border-secondary-700 text-primary-100 rounded border font-normal;
+}
+
+.input-field-primary.focused {
+  @apply ring-2 ring-tertiary-500;
+}
+
+.input-field-primary.disabled {
+  @apply cursor-not-allowed;
+}
+
+.input-field-primary.error {
+  @apply ring-2 ring-red-500;
+}
+
+.list-item {
+  @apply cursor-pointer transition-all;
+  @apply text-primary-500;
+  @apply hover:bg-secondary-800/75 hover:text-primary-100;
+}
+
+.list-item.active {
+  @apply bg-tertiary-500/75 text-primary-100 font-bold;
+}
+
+::-webkit-scrollbar {
+  @apply w-1 h-1;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-secondary-700;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-secondary-600;
+}
